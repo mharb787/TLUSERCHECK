@@ -20304,6 +20304,14 @@
       "score": 76,
       "source": "PyPI Top"
     },
+    "fmrl": {
+      "cache_version": 16,
+      "checked_at": "2026-11-29T10:25:58.827369+00:00",
+      "fragment_status": "Auction",
+      "project": "FMRL",
+      "score": 90,
+      "source": "Hacker News Show HN"
+    },
     "fnlp": {
       "cache_version": 16,
       "checked_at": "2026-06-05T13:26:10.983646+00:00",
@@ -60176,6 +60184,14 @@
       "score": 93,
       "source": "City Names"
     },
+    "tabc": {
+      "cache_version": 16,
+      "checked_at": "2026-11-29T10:25:58.937188+00:00",
+      "fragment_status": "Auction",
+      "project": "tabc",
+      "score": 89,
+      "source": "GitHub Trending (daily)"
+    },
     "tabe": {
       "cache_version": 16,
       "checked_at": "2026-05-14T13:14:49.384079+00:00",
@@ -71231,6 +71247,14 @@
       "project": "YOLO",
       "score": 100,
       "source": "GitHub New Repos"
+    },
+    "yolt": {
+      "cache_version": 16,
+      "checked_at": "2026-11-29T10:25:58.694777+00:00",
+      "fragment_status": "Auction",
+      "project": "Yolt",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "yomi": {
       "cache_version": 16,
