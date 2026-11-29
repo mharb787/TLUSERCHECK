@@ -3296,6 +3296,14 @@
       "score": 93,
       "source": "City Names"
     },
+    "arke": {
+      "cache_version": 16,
+      "checked_at": "2026-11-29T18:47:47.688222+00:00",
+      "fragment_status": "Auction",
+      "project": "Arke",
+      "score": 100,
+      "source": "GitHub Trending (weekly)"
+    },
     "arks": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:48:22.003727+00:00",
