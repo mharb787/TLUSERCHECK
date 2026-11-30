@@ -67448,6 +67448,14 @@
       "score": 93,
       "source": "City Names"
     },
+    "wada": {
+      "cache_version": 16,
+      "checked_at": "2026-11-30T22:22:54.915063+00:00",
+      "fragment_status": "Auction",
+      "project": "Wada",
+      "score": 87,
+      "source": "Hacker News New"
+    },
     "wadc": {
       "cache_version": 16,
       "checked_at": "2026-06-18T21:52:35.971617+00:00",
