@@ -28496,6 +28496,14 @@
       "score": 100,
       "source": "GitHub New Repos"
     },
+    "inba": {
+      "cache_version": 16,
+      "checked_at": "2026-12-01T10:59:04.850662+00:00",
+      "fragment_status": "Auction",
+      "project": "Inba",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "inbq": {
       "cache_version": 16,
       "checked_at": "2026-05-20T16:40:48.055749+00:00",
@@ -60680,6 +60688,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "tapy": {
+      "cache_version": 16,
+      "checked_at": "2026-12-01T10:59:04.568145+00:00",
+      "fragment_status": "Auction",
+      "project": "Tapy",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "tara": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:26:46.154761+00:00",
@@ -62527,6 +62543,14 @@
       "project": "togs",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "tohd": {
+      "cache_version": 16,
+      "checked_at": "2026-12-01T10:59:04.327547+00:00",
+      "fragment_status": "Auction",
+      "project": "ToHD",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "toil": {
       "cache_version": 16,
