@@ -16,6 +16,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "aamt": {
+      "cache_version": 16,
+      "checked_at": "2026-12-02T08:28:54.128569+00:00",
+      "fragment_status": "Auction",
+      "project": "Aamt",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "aane": {
       "cache_version": 16,
       "checked_at": "2026-08-13T19:14:01.475772+00:00",
@@ -11232,6 +11240,14 @@
       "score": 75,
       "source": "GitHub Topic (ai)"
     },
+    "cpui": {
+      "cache_version": 16,
+      "checked_at": "2026-12-02T08:28:54.912165+00:00",
+      "fragment_status": "Auction",
+      "project": "cpui",
+      "score": 91,
+      "source": "GitHub Trending (daily)"
+    },
     "cqlai": {
       "cache_version": 16,
       "checked_at": "2026-05-10T19:46:55.600889+00:00",
@@ -16519,6 +16535,14 @@
       "project": "ebpf",
       "score": 100,
       "source": "GitHub New Repos"
+    },
+    "ebti": {
+      "cache_version": 16,
+      "checked_at": "2026-12-02T08:28:54.327844+00:00",
+      "fragment_status": "Auction",
+      "project": "ebti",
+      "score": 98,
+      "source": "GitHub Trending (daily)"
     },
     "ecco": {
       "cache_version": 16,
@@ -27048,6 +27072,14 @@
       "score": 75,
       "source": "GitHub Topic (ai)"
     },
+    "hrun": {
+      "cache_version": 16,
+      "checked_at": "2026-12-02T08:28:55.108244+00:00",
+      "fragment_status": "Auction",
+      "project": "HRun",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "hrvy": {
       "cache_version": 16,
       "checked_at": "2026-09-24T19:04:51.287810+00:00",
@@ -29711,6 +29743,14 @@
       "project": "Jawz",
       "score": 100,
       "source": "Hacker News Show HN"
+    },
+    "jaxe": {
+      "cache_version": 16,
+      "checked_at": "2026-12-02T08:28:54.515748+00:00",
+      "fragment_status": "Auction",
+      "project": "jaxe",
+      "score": 96,
+      "source": "GitHub Trending (daily)"
     },
     "jaxl": {
       "cache_version": 16,
@@ -71263,6 +71303,14 @@
       "project": "yoha",
       "score": 100,
       "source": "GitHub New Repos"
+    },
+    "yoji": {
+      "cache_version": 16,
+      "checked_at": "2026-12-02T08:28:54.712251+00:00",
+      "fragment_status": "Auction",
+      "project": "yoji",
+      "score": 91,
+      "source": "GitHub Trending (daily)"
     },
     "yoke": {
       "cache_version": 16,
