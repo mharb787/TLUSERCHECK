@@ -9576,6 +9576,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "chui": {
+      "cache_version": 16,
+      "checked_at": "2026-12-03T10:28:47.592391+00:00",
+      "fragment_status": "Auction",
+      "project": "Chui",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "chum": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:58:30.584052+00:00",
@@ -16855,6 +16863,14 @@
       "project": "eetf",
       "score": 88,
       "source": "Crates.io"
+    },
+    "eevi": {
+      "cache_version": 16,
+      "checked_at": "2026-12-03T10:28:47.407142+00:00",
+      "fragment_status": "Auction",
+      "project": "Eevi",
+      "score": 92,
+      "source": "Product Hunt"
     },
     "eevo": {
       "cache_version": 16,
