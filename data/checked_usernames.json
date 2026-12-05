@@ -28424,6 +28424,14 @@
       "score": 88,
       "source": "PyPI Top"
     },
+    "imgt": {
+      "cache_version": 16,
+      "checked_at": "2026-12-05T03:52:33.189597+00:00",
+      "fragment_status": "HTTP 500",
+      "project": "Imgt",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "imia": {
       "cache_version": 16,
       "checked_at": "2026-05-20T16:40:47.478224+00:00",
