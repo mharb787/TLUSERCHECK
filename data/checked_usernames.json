@@ -45208,6 +45208,14 @@
       "score": 87,
       "source": "GitHub Topic (computer-vision)"
     },
+    "opsh": {
+      "cache_version": 16,
+      "checked_at": "2026-12-06T18:14:27.550493+00:00",
+      "fragment_status": "Auction",
+      "project": "Opsh",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "opsy": {
       "cache_version": 16,
       "checked_at": "2026-05-11T18:05:12.146782+00:00",
@@ -52855,6 +52863,14 @@
       "project": "rile",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "rili": {
+      "cache_version": 16,
+      "checked_at": "2026-12-06T18:14:27.733904+00:00",
+      "fragment_status": "Auction",
+      "project": "Rili",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "rill": {
       "cache_version": 16,
@@ -62669,6 +62685,14 @@
       "checked_at": "2026-05-10T12:36:55.645059+00:00",
       "fragment_status": "Taken",
       "project": "Tokid",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
+    "toko": {
+      "cache_version": 16,
+      "checked_at": "2026-12-06T18:14:27.343615+00:00",
+      "fragment_status": "Auction",
+      "project": "TOKO",
       "score": 100,
       "source": "Hacker News Show HN"
     },
