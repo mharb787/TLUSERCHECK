@@ -50856,6 +50856,14 @@
       "score": 75,
       "source": "GitHub Topic (nlp)"
     },
+    "qocq": {
+      "cache_version": 16,
+      "checked_at": "2026-12-07T07:59:42.381033+00:00",
+      "fragment_status": "Auction",
+      "project": "Qocq",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "qodo": {
       "cache_version": 16,
       "checked_at": "2026-07-09T21:40:02.945707+00:00",
