@@ -10872,6 +10872,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "copa": {
+      "cache_version": 16,
+      "checked_at": "2026-12-07T21:26:50.092818+00:00",
+      "fragment_status": "Auction",
+      "project": "COPA",
+      "score": 87,
+      "source": "Hacker News New"
+    },
     "cope": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:58:38.928087+00:00",
@@ -38879,6 +38887,14 @@
       "project": "miff",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "miga": {
+      "cache_version": 16,
+      "checked_at": "2026-12-07T21:26:50.211114+00:00",
+      "fragment_status": "Auction",
+      "project": "Miga",
+      "score": 92,
+      "source": "Product Hunt"
     },
     "migc": {
       "cache_version": 16,
