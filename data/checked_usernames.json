@@ -23744,6 +23744,14 @@
       "score": 100,
       "source": "GitHub New Repos"
     },
+    "gopu": {
+      "cache_version": 16,
+      "checked_at": "2026-12-08T19:28:49.100873+00:00",
+      "fragment_status": "Auction",
+      "project": "Gopu",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "gopy": {
       "cache_version": 16,
       "checked_at": "2026-06-02T10:57:17.848905+00:00",
@@ -55288,6 +55296,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "sayo": {
+      "cache_version": 16,
+      "checked_at": "2026-12-08T19:28:49.298025+00:00",
+      "fragment_status": "Auction",
+      "project": "Sayo",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "says": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:21:22.034706+00:00",
@@ -65839,6 +65855,14 @@
       "project": "vale",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "vali": {
+      "cache_version": 16,
+      "checked_at": "2026-12-08T19:28:49.496583+00:00",
+      "fragment_status": "Auction",
+      "project": "Vali (Ramayana)",
+      "score": 87,
+      "source": "Wikipedia Trending"
     },
     "valm": {
       "cache_version": 16,
