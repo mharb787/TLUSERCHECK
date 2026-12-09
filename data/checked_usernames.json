@@ -42112,6 +42112,14 @@
       "score": 100,
       "source": "GitHub New Repos"
     },
+    "nedo": {
+      "cache_version": 16,
+      "checked_at": "2026-12-09T04:13:17.866098+00:00",
+      "fragment_status": "Auction",
+      "project": "nedo",
+      "score": 100,
+      "source": "GitHub Trending (weekly)"
+    },
     "need": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:19:18.213703+00:00",
