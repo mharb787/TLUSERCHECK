@@ -14672,6 +14672,14 @@
       "score": 100,
       "source": "GitHub New Repos"
     },
+    "doan": {
+      "cache_version": 16,
+      "checked_at": "2026-12-09T17:54:19.372735+00:00",
+      "fragment_status": "Auction",
+      "project": "Doan",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "doap": {
       "cache_version": 16,
       "checked_at": "2026-06-18T11:13:06.898212+00:00",
@@ -66487,6 +66495,14 @@
       "project": "vext",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "veyl": {
+      "cache_version": 16,
+      "checked_at": "2026-12-09T17:54:19.204695+00:00",
+      "fragment_status": "Auction",
+      "project": "Veyl",
+      "score": 87,
+      "source": "Hacker News New"
     },
     "veys": {
       "cache_version": 16,
