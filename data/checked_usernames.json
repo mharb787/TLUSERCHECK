@@ -61896,6 +61896,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "thsc": {
+      "cache_version": 16,
+      "checked_at": "2026-12-10T07:10:06.153558+00:00",
+      "fragment_status": "Auction",
+      "project": "THSC",
+      "score": 75,
+      "source": "Hacker News New"
+    },
     "thud": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:22:41.427551+00:00",
@@ -70263,6 +70271,14 @@
       "project": "XMFS",
       "score": 75,
       "source": "Hacker News New"
+    },
+    "xmgo": {
+      "cache_version": 16,
+      "checked_at": "2026-12-10T07:10:06.277713+00:00",
+      "fragment_status": "Auction",
+      "project": "XMGO",
+      "score": 89,
+      "source": "GitHub Trending (daily)"
     },
     "xmpp": {
       "cache_version": 16,
