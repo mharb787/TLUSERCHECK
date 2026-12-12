@@ -34384,6 +34384,14 @@
       "score": 100,
       "source": "GitHub New Repos"
     },
+    "ldsa": {
+      "cache_version": 16,
+      "checked_at": "2026-12-12T06:57:23.024663+00:00",
+      "fragment_status": "Auction",
+      "project": "LDSA",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "ldtk": {
       "cache_version": 16,
       "checked_at": "2026-05-21T01:50:51.420336+00:00",
@@ -35591,6 +35599,14 @@
       "project": "livy",
       "score": 88,
       "source": "PyPI Top"
+    },
+    "liwd": {
+      "cache_version": 16,
+      "checked_at": "2026-12-12T06:57:23.453574+00:00",
+      "fragment_status": "Auction",
+      "project": "LiWD",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "lixi": {
       "cache_version": 16,
@@ -52007,6 +52023,14 @@
       "project": "RDST",
       "score": 75,
       "source": "GitHub Topic (deep-learning)"
+    },
+    "rdui": {
+      "cache_version": 16,
+      "checked_at": "2026-12-12T06:57:22.775739+00:00",
+      "fragment_status": "Auction",
+      "project": "RDUI",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "rdxl": {
       "cache_version": 16,
