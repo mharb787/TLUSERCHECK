@@ -13624,6 +13624,14 @@
       "score": 100,
       "source": "App Store Top"
     },
+    "deps": {
+      "cache_version": 16,
+      "checked_at": "2026-12-13T09:48:43.374886+00:00",
+      "fragment_status": "Auction",
+      "project": "Deps-piechart",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "dept": {
       "cache_version": 16,
       "checked_at": "2026-05-16T17:33:05.060092+00:00",
@@ -67359,6 +67367,14 @@
       "project": "Voro",
       "score": 100,
       "source": "Hacker News Show HN"
+    },
+    "vorp": {
+      "cache_version": 16,
+      "checked_at": "2026-12-13T09:48:43.493720+00:00",
+      "fragment_status": "Auction",
+      "project": "VORP",
+      "score": 92,
+      "source": "Product Hunt"
     },
     "vosk": {
       "cache_version": 16,
