@@ -17728,6 +17728,14 @@
       "score": 93,
       "source": "City Names"
     },
+    "enio": {
+      "cache_version": 16,
+      "checked_at": "2026-12-14T15:52:25.049466+00:00",
+      "fragment_status": "Auction",
+      "project": "Enio",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "enju": {
       "cache_version": 16,
       "checked_at": "2026-05-28T19:19:48.945501+00:00",
