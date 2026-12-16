@@ -72672,6 +72672,14 @@
       "score": 87,
       "source": "Wikipedia Trending"
     },
+    "zots": {
+      "cache_version": 16,
+      "checked_at": "2026-12-16T16:37:07.167513+00:00",
+      "fragment_status": "Auction",
+      "project": "Zots",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "zova": {
       "cache_version": 16,
       "checked_at": "2026-06-24T12:35:13.319482+00:00",
