@@ -3760,6 +3760,14 @@
       "score": 93,
       "source": "City Names"
     },
+    "atel": {
+      "cache_version": 16,
+      "checked_at": "2026-12-17T03:14:43.358149+00:00",
+      "fragment_status": "Auction",
+      "project": "atel",
+      "score": 89,
+      "source": "GitHub Trending (daily)"
+    },
     "ates": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:57:20.918825+00:00",
@@ -52119,6 +52127,14 @@
       "project": "rear",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "reav": {
+      "cache_version": 16,
+      "checked_at": "2026-12-17T03:14:43.114035+00:00",
+      "fragment_status": "Auction",
+      "project": "reav",
+      "score": 90,
+      "source": "GitHub Trending (daily)"
     },
     "rebs": {
       "cache_version": 16,
