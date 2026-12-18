@@ -31272,6 +31272,14 @@
       "score": 100,
       "source": "Hacker News Show HN"
     },
+    "kads": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T08:50:37.369091+00:00",
+      "fragment_status": "Auction",
+      "project": "KADS",
+      "score": 92,
+      "source": "Product Hunt"
+    },
     "kaes": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:17:40.780230+00:00",
@@ -36431,6 +36439,14 @@
       "project": "lovr",
       "score": 100,
       "source": "GitHub New Repos"
+    },
+    "lowb": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T08:50:36.319843+00:00",
+      "fragment_status": "Auction",
+      "project": "lowb",
+      "score": 90,
+      "source": "GitHub Trending (daily)"
     },
     "lowe": {
       "cache_version": 16,
