@@ -4720,6 +4720,14 @@
       "score": 93,
       "source": "City Names"
     },
+    "bamf": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T19:52:56.684515+00:00",
+      "fragment_status": "Auction",
+      "project": "BAMF",
+      "score": 87,
+      "source": "Hacker News New"
+    },
     "baml": {
       "cache_version": 16,
       "checked_at": "2026-05-14T13:14:47.025004+00:00",
@@ -17943,6 +17951,14 @@
       "project": "EoRA",
       "score": 87,
       "source": "GitHub Topic (llm)"
+    },
+    "eotw": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T19:52:56.449347+00:00",
+      "fragment_status": "Auction",
+      "project": "EOTW",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "eper": {
       "cache_version": 16,
