@@ -6280,6 +6280,14 @@
       "score": 100,
       "source": "Hacker News Show HN"
     },
+    "blit": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T02:46:08.474532+00:00",
+      "fragment_status": "Auction",
+      "project": "Blit",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "blob": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:57:55.954965+00:00",
@@ -15751,6 +15759,14 @@
       "project": "dspy",
       "score": 100,
       "source": "GitHub New Repos"
+    },
+    "dssh": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T02:46:09.266598+00:00",
+      "fragment_status": "Auction",
+      "project": "Dssh",
+      "score": 90,
+      "source": "Hacker News Show HN"
     },
     "dsta": {
       "cache_version": 16,
@@ -60695,6 +60711,14 @@
       "project": "TAKG",
       "score": 90,
       "source": "GitHub Topic (nlp)"
+    },
+    "takt": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T02:46:08.724220+00:00",
+      "fragment_status": "Auction",
+      "project": "Takt",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "taku": {
       "cache_version": 16,
