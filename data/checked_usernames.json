@@ -2112,6 +2112,14 @@
       "score": 88,
       "source": "Crates.io"
     },
+    "amda": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T23:10:51.291469+00:00",
+      "fragment_status": "Auction",
+      "project": "AMDA",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "amdb": {
       "cache_version": 16,
       "checked_at": "2026-07-24T20:01:14.756179+00:00",
@@ -44184,6 +44192,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "oaza": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T23:10:51.662504+00:00",
+      "fragment_status": "Auction",
+      "project": "Oaza",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "oban": {
       "cache_version": 16,
       "checked_at": "2026-05-23T20:29:14.951984+00:00",
@@ -46111,6 +46127,14 @@
       "project": "owns",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "ownz": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T23:10:51.408713+00:00",
+      "fragment_status": "Auction",
+      "project": "Ownz",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "owse": {
       "cache_version": 16,
@@ -48175,6 +48199,14 @@
       "project": "pira\u00ed",
       "score": 93,
       "source": "City Names"
+    },
+    "pirc": {
+      "cache_version": 16,
+      "checked_at": "2026-12-18T23:10:51.531485+00:00",
+      "fragment_status": "Auction",
+      "project": "PiRC",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "pirn": {
       "cache_version": 16,
