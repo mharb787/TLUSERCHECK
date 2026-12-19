@@ -44168,6 +44168,14 @@
       "score": 87,
       "source": "GitHub Topic (computer-vision)"
     },
+    "oara": {
+      "cache_version": 16,
+      "checked_at": "2026-12-19T17:50:22.351059+00:00",
+      "fragment_status": "Auction",
+      "project": "OAra-Instinct 0.68/1.7B local-first single",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "oars": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:19:37.741026+00:00",
@@ -45895,6 +45903,14 @@
       "project": "Otis",
       "score": 87,
       "source": "Hacker News New"
+    },
+    "ottu": {
+      "cache_version": 16,
+      "checked_at": "2026-12-19T17:50:22.571990+00:00",
+      "fragment_status": "Auction",
+      "project": "Ottu",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "otty": {
       "cache_version": 16,
