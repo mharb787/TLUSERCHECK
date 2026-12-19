@@ -13128,6 +13128,14 @@
       "score": 88,
       "source": "GitHub Topic (ai)"
     },
+    "dcut": {
+      "cache_version": 16,
+      "checked_at": "2026-12-19T23:25:49.984800+00:00",
+      "fragment_status": "Auction",
+      "project": "dcut.studio",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "ddev": {
       "cache_version": 16,
       "checked_at": "2026-05-28T19:19:49.290465+00:00",
@@ -14375,6 +14383,14 @@
       "project": "dirt",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "diru": {
+      "cache_version": 16,
+      "checked_at": "2026-12-19T23:25:50.187439+00:00",
+      "fragment_status": "Auction",
+      "project": "DIRU",
+      "score": 87,
+      "source": "Hacker News New"
     },
     "disc": {
       "cache_version": 16,
@@ -42463,6 +42479,14 @@
       "project": "nerv",
       "score": 100,
       "source": "GitHub New Repos"
+    },
+    "nery": {
+      "cache_version": 16,
+      "checked_at": "2026-12-19T23:25:49.714350+00:00",
+      "fragment_status": "Auction",
+      "project": "Nery",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "nesa": {
       "cache_version": 16,
