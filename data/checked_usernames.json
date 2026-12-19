@@ -54152,6 +54152,14 @@
       "score": 87,
       "source": "GitHub Topic (deep-learning)"
     },
+    "rsim": {
+      "cache_version": 16,
+      "checked_at": "2026-12-19T07:42:57.310747+00:00",
+      "fragment_status": "Auction",
+      "project": "Rsim",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "rsip": {
       "cache_version": 16,
       "checked_at": "2026-05-24T18:46:59.857317+00:00",
@@ -67183,6 +67191,14 @@
       "project": "visp",
       "score": 100,
       "source": "GitHub Topic (computer-vision)"
+    },
+    "visu": {
+      "cache_version": 16,
+      "checked_at": "2026-12-19T07:42:57.456515+00:00",
+      "fragment_status": "Auction",
+      "project": "Visu",
+      "score": 87,
+      "source": "Wikipedia Trending"
     },
     "visx": {
       "cache_version": 16,
