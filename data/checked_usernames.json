@@ -30496,6 +30496,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "jiwa": {
+      "cache_version": 16,
+      "checked_at": "2026-12-21T21:47:15.333871+00:00",
+      "fragment_status": "Auction",
+      "project": "jiwa",
+      "score": 90,
+      "source": "GitHub Trending (daily)"
+    },
     "jiwer": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:35:05.190293+00:00",
@@ -41143,6 +41151,14 @@
       "project": "mukh",
       "score": 94,
       "source": "GitHub Topic (ai)"
+    },
+    "muki": {
+      "cache_version": 16,
+      "checked_at": "2026-12-21T21:47:15.096007+00:00",
+      "fragment_status": "Auction",
+      "project": "Muki",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "mula": {
       "cache_version": 16,
