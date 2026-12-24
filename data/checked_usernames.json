@@ -10328,6 +10328,14 @@
       "score": 75,
       "source": "GitHub Topic (llm)"
     },
+    "cmrx": {
+      "cache_version": 16,
+      "checked_at": "2026-12-24T00:50:30.223398+00:00",
+      "fragment_status": "Auction",
+      "project": "CMRX",
+      "score": 75,
+      "source": "Hacker News New"
+    },
     "cmus": {
       "cache_version": 16,
       "checked_at": "2026-06-07T19:39:10.211820+00:00",
@@ -28664,6 +28672,14 @@
       "score": 89,
       "source": "GitHub Topic (machine-learning)"
     },
+    "imsg": {
+      "cache_version": 16,
+      "checked_at": "2026-12-24T00:50:30.402915+00:00",
+      "fragment_status": "Auction",
+      "project": "imsg",
+      "score": 89,
+      "source": "GitHub Trending (daily)"
+    },
     "imsz": {
       "cache_version": 16,
       "checked_at": "2026-05-19T08:51:44.305062+00:00",
@@ -39767,6 +39783,14 @@
       "project": "mlmw",
       "score": 75,
       "source": "GitHub Topic (machine-learning)"
+    },
+    "mloc": {
+      "cache_version": 16,
+      "checked_at": "2026-12-24T00:50:30.565135+00:00",
+      "fragment_status": "Auction",
+      "project": "mloc",
+      "score": 89,
+      "source": "GitHub Trending (daily)"
     },
     "mlop": {
       "cache_version": 16,
