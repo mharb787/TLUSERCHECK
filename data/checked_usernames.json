@@ -7856,6 +7856,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "buse": {
+      "cache_version": 16,
+      "checked_at": "2026-12-24T14:27:09.178894+00:00",
+      "fragment_status": "Auction",
+      "project": "BUSE",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "bush": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:58:18.443023+00:00",
@@ -31927,6 +31935,14 @@
       "project": "keda",
       "score": 100,
       "source": "GitHub New Repos"
+    },
+    "kedo": {
+      "cache_version": 16,
+      "checked_at": "2026-12-24T14:27:09.387954+00:00",
+      "fragment_status": "Auction",
+      "project": "Kedo",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "keef": {
       "cache_version": 16,
