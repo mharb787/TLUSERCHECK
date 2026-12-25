@@ -10432,6 +10432,14 @@
       "score": 75,
       "source": "GitHub Topic (machine-learning)"
     },
+    "cnpj": {
+      "cache_version": 16,
+      "checked_at": "2026-12-25T18:57:47.210795+00:00",
+      "fragment_status": "Auction",
+      "project": "Cnpj-Skill",
+      "score": 90,
+      "source": "Hacker News Show HN"
+    },
     "cnpm": {
       "cache_version": 16,
       "checked_at": "2026-06-05T23:50:43.235383+00:00",
@@ -27208,6 +27216,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "hozo": {
+      "cache_version": 16,
+      "checked_at": "2026-12-25T18:57:46.801467+00:00",
+      "fragment_status": "Auction",
+      "project": "Hozo",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "hpke": {
       "cache_version": 16,
       "checked_at": "2026-05-14T11:28:52.035395+00:00",
@@ -34247,6 +34263,14 @@
       "project": "lark",
       "score": 95,
       "source": "English Dictionary"
+    },
+    "larl": {
+      "cache_version": 16,
+      "checked_at": "2026-12-25T18:57:47.410489+00:00",
+      "fragment_status": "Auction",
+      "project": "LARL",
+      "score": 87,
+      "source": "Hacker News New"
     },
     "larp": {
       "cache_version": 16,
@@ -51575,6 +51599,14 @@
       "project": "QVAC",
       "score": 87,
       "source": "Hacker News New"
+    },
+    "qwac": {
+      "cache_version": 16,
+      "checked_at": "2026-12-25T18:57:46.989972+00:00",
+      "fragment_status": "Auction",
+      "project": "Qwac",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "qwen": {
       "cache_version": 16,
@@ -72039,6 +72071,14 @@
       "project": "yoro",
       "score": 93,
       "source": "City Names"
+    },
+    "yoto": {
+      "cache_version": 16,
+      "checked_at": "2026-12-25T18:57:47.598698+00:00",
+      "fragment_status": "Auction",
+      "project": "Yoto: Music, Stories, Sleep",
+      "score": 100,
+      "source": "App Store Top"
     },
     "your": {
       "cache_version": 16,
