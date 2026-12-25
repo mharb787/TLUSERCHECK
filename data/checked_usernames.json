@@ -6952,6 +6952,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "bose": {
+      "cache_version": 16,
+      "checked_at": "2026-12-25T05:42:43.079871+00:00",
+      "fragment_status": "Auction",
+      "project": "Bose",
+      "score": 93,
+      "source": "App Store Top"
+    },
     "bosh": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:58:03.080934+00:00",
@@ -38007,6 +38015,14 @@
       "project": "mason",
       "score": 87,
       "source": "GitHub Topic (api)"
+    },
+    "masp": {
+      "cache_version": 16,
+      "checked_at": "2026-12-25T05:42:42.881013+00:00",
+      "fragment_status": "Auction",
+      "project": "MASP",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "masr": {
       "cache_version": 16,
