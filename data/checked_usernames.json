@@ -21216,6 +21216,14 @@
       "score": 88,
       "source": "Crates.io"
     },
+    "ftlc": {
+      "cache_version": 16,
+      "checked_at": "2026-12-26T19:46:08.871526+00:00",
+      "fragment_status": "Auction",
+      "project": "ftlc",
+      "score": 81,
+      "source": "GitHub Trending (daily)"
+    },
     "ftoa": {
       "cache_version": 16,
       "checked_at": "2026-05-19T17:19:29.427505+00:00",
