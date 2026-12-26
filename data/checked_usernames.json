@@ -57424,6 +57424,14 @@
       "score": 100,
       "source": "App Store Top"
     },
+    "sirm": {
+      "cache_version": 16,
+      "checked_at": "2026-12-26T23:02:46.521828+00:00",
+      "fragment_status": "Auction",
+      "project": "SIRM-Studio",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "sirs": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:21:47.012089+00:00",
