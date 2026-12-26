@@ -3624,6 +3624,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "askx": {
+      "cache_version": 16,
+      "checked_at": "2026-12-26T15:53:29.340359+00:00",
+      "fragment_status": "Auction",
+      "project": "Askx",
+      "score": 87,
+      "source": "Hacker News New"
+    },
     "asni": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:26:12.755092+00:00",
@@ -29775,6 +29783,14 @@
       "project": "jail",
       "score": 100,
       "source": "English Dictionary"
+    },
+    "jain": {
+      "cache_version": 16,
+      "checked_at": "2026-12-26T15:53:29.515522+00:00",
+      "fragment_status": "Auction",
+      "project": "Jain",
+      "score": 97,
+      "source": "Wikipedia Trending"
     },
     "jais": {
       "cache_version": 16,
