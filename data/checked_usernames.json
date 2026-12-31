@@ -15152,6 +15152,14 @@
       "score": 87,
       "source": "Hacker News New"
     },
+    "dooc": {
+      "cache_version": 16,
+      "checked_at": "2026-12-31T22:47:56.337769+00:00",
+      "fragment_status": "Auction",
+      "project": "Dooc",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "doom": {
       "cache_version": 16,
       "checked_at": "2026-05-11T10:59:16.834178+00:00",
