@@ -33840,6 +33840,14 @@
       "score": 100,
       "source": "GitHub New Repos"
     },
+    "kwop": {
+      "cache_version": 16,
+      "checked_at": "2027-01-01T18:51:34.465354+00:00",
+      "fragment_status": "Auction",
+      "project": "KWOP",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "kwrt": {
       "cache_version": 16,
       "checked_at": "2026-05-21T15:51:45.900562+00:00",
@@ -62504,6 +62512,14 @@
       "score": 95,
       "source": "English Dictionary"
     },
+    "tico": {
+      "cache_version": 16,
+      "checked_at": "2027-01-01T18:51:34.652710+00:00",
+      "fragment_status": "Auction",
+      "project": "Tico",
+      "score": 100,
+      "source": "Hacker News Show HN"
+    },
     "tics": {
       "cache_version": 16,
       "checked_at": "2026-05-11T11:22:42.053947+00:00",
@@ -68151,6 +68167,14 @@
       "project": "vviz",
       "score": 87,
       "source": "GitHub Topic (computer-vision)"
+    },
+    "vyay": {
+      "cache_version": 16,
+      "checked_at": "2027-01-01T18:51:35.105541+00:00",
+      "fragment_status": "Auction",
+      "project": "Vyay",
+      "score": 100,
+      "source": "Hacker News Show HN"
     },
     "vybn": {
       "cache_version": 16,
